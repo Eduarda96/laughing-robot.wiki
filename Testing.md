@@ -1,4 +1,4 @@
-Install Java
+#Install Java
 
 Open Windows PowerShell and type:
 
@@ -12,12 +12,19 @@ Go to the next step. If Java is not installed, abort this testing!
 
 Get latest release
 
-Go to:
+#Go to:
 
 https://github.com/Eduarda96/laughing-robot/wiki/Testing/_editand 
 download the latest release.
 
-Run
+#Run
 
 java -cp sum-0.0.2-SNAPSHOT.jar s2b.tst.sum.App
-Input
+
+
+##Test Case
+#Test Case 001
+|  Action            |   Expected   |
+|----------          |--------------|
+|Type '0' in field A |-----
+|Type '0' in field B |A = 0,000000 B= 0,000000 SUM = 0,00000
