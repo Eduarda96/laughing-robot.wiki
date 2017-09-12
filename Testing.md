@@ -29,3 +29,10 @@ java -cp sum-0.0.2-SNAPSHOT.jar s2b.tst.sum.App
 |----------|--------------|
 |Type '0' in first | |
 |Type '0' in second |Total soma:0.0|
+
+#Test Case 0012
+
+|Action|Expected|
+|----------|--------------|
+|Type '1' in first | |
+|Type '0' in second |Total soma:0.0|
