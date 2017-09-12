@@ -24,7 +24,8 @@ java -cp sum-0.0.2-SNAPSHOT.jar s2b.tst.sum.App
 
 ##Test Case
 #Test Case 001
-|  Action            |   Expected   |
-|----------          |--------------|
-|Type '0' in field A |-----
-|Type '0' in field B |A = 0,000000 B= 0,000000 SUM = 0,00000
+
+|Action|Expected|
+|----------|--------------|
+|Type '0' in first | |
+|Type '0' in second |Total soma:0.0|
