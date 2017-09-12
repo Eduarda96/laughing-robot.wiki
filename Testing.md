@@ -14,10 +14,10 @@ Get latest release
 
 Go to:
 
-https://github.com/masmangan/friendly-computing-machine/releases
-and download the latest release.
+https://github.com/Eduarda96/laughing-robot/wiki/Testing/_editand 
+download the latest release.
 
 Run
 
-java -cp sum-0.0.1-SNAPSHOT.jar s2b.tst.sum.App
+java -cp sum-0.0.2-SNAPSHOT.jar s2b.tst.sum.App
 Input
