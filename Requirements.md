@@ -1,4 +1,4 @@
-Como criar história de usuário: https:
+#Como criar história de usuário: 
 As histórias de usuários são descrições curtas e simples de um recurso contado a partir da perspectiva da pessoa que deseja a nova capacidade, geralmente um usuário ou cliente do sistema. Eles geralmente seguem um modelo simples:
 
 https://www.mountaingoatsoftware.com/agile/user-stories
