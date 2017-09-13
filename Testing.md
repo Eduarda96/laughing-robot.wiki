@@ -42,8 +42,8 @@ java -cp sum-0.0.2-SNAPSHOT.jar s2b.tst.sum.App
 
 |Action|Expected|
 |----------|--------------|
-|Type '0.5' in first | |
-|Type '0.5' in second |Total soma:1.0|
+|Type '0,5' in first | |
+|Type '0,5' in second |Total soma:1.0|
 
 #Test Case 004
 
