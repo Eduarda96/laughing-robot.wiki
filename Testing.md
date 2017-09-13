@@ -38,18 +38,21 @@ java -cp sum-0.0.2-SNAPSHOT.jar s2b.tst.sum.App
 |Type '0' in second |Total soma:1.0|
 
 #Test Case 002
+
 |Action|Expected|
 |----------|--------------|
 |Type '0.5' in first | |
 |Type '0.5' in second |Total soma:1.0|
 
 #Test Case 003
+
 |Action|Expected|
 |----------|--------------|
 |Type '-10' in first | |
 |Type '0' in second |Total soma:ERRO|
 
 #Test Case 004
+
 |Action|Expected|
 |----------|--------------|
 |Type '0' in first | |
