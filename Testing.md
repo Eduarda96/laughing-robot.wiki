@@ -50,12 +50,12 @@ java -cp sum-0.0.2-SNAPSHOT.jar s2b.tst.sum.App
 |Action|Expected|
 |----------|--------------|
 |Type '-10' in first | |
-|Type '0' in second |Total soma:ERRO|
+|Type '0' in second |ERRO|
 
 #Test Case 005
 
 |Action|Expected|
 |----------|--------------|
 |Type '0' in first | |
-|Type '-10' in second |Total soma:ERRO|
+|Type '-10' in second |ERRO|
 
